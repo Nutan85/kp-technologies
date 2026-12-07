@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import {
-  MapPin, Mail, Phone, MessageCircle, Send, Loader2, User, Building,
+  MapPin, Mail, Phone, MessageCircle, Send, Loader2, User, Building, Globe2,
   CheckCircle2, Clock,
 } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
@@ -129,8 +129,8 @@ export default function Contact() {
           <h2 className="font-display text-3xl lg:text-5xl font-bold text-white mt-3 mb-4">
             Let's Build Something Great
           </h2>
-          <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-            Tell us about your project and get a free consultation with our team.
+          <p className="text-slate-400 text-lg max-w-3xl mx-auto leading-relaxed">
+            If you are looking to automate your business processes and improve productivity, we would be happy to provide a free consultation and demo. Please let me know a convenient time to connect.
           </p>
         </motion.div>
 
@@ -143,6 +143,17 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
             className="flex flex-col gap-4"
           >
+            {/* Contact Person */}
+            <div className="glass-card rounded-2xl p-5 flex items-center gap-4">
+              <div className="flex-shrink-0 w-11 h-11 rounded-xl bg-orange-500/10 border border-orange-400/20 flex items-center justify-center">
+                <User className="w-5 h-5 text-orange-300" />
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-0.5">Contact Person</div>
+                <div className="text-white text-sm">{CONTACT.person}</div>
+              </div>
+            </div>
+
             {/* Phone */}
             <a
               href={CONTACT.phoneHref}
@@ -186,6 +197,23 @@ export default function Contact() {
               <div className="flex-1 min-w-0">
                 <div className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-0.5">Email</div>
                 <div className="text-white text-sm truncate group-hover:text-cyan-400 transition-colors duration-200">{CONTACT.email}</div>
+              </div>
+            </a>
+
+            {/* Website */}
+            <a
+              href={CONTACT.websiteHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Visit ${CONTACT.website}`}
+              className="glass-card rounded-2xl p-5 flex items-center gap-4 hover:border-orange-400/30 transition-all duration-300 group"
+            >
+              <div className="flex-shrink-0 w-11 h-11 rounded-xl bg-orange-500/10 border border-orange-400/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                <Globe2 className="w-5 h-5 text-orange-300" />
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-0.5">Website</div>
+                <div className="text-white text-sm truncate group-hover:text-orange-300 transition-colors duration-200">{CONTACT.website}</div>
               </div>
             </a>
 

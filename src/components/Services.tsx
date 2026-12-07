@@ -1,36 +1,42 @@
 import { motion } from 'framer-motion';
-import { Code2, Smartphone, Database, Palette, TrendingUp, ArrowUpRight } from 'lucide-react';
+import { Code2, Smartphone, Megaphone, Boxes, UsersRound, Braces, ArrowUpRight } from 'lucide-react';
 
 const services = [
   {
     icon: Code2,
-    title: 'Web Design & Development',
-    desc: 'Custom portals, SaaS platforms, e-commerce stores, and modern web applications built with React, Next.js, and Django.',
-    tags: ['React', 'Next.js', 'Django', 'E-Commerce', 'Portals'],
+    title: 'Website Development',
+    desc: 'Conversion-focused websites, portals, e-commerce stores, and web applications tailored to your business goals.',
+    tags: ['Websites', 'Portals', 'E-Commerce', 'Web Apps'],
   },
   {
     icon: Smartphone,
-    title: 'Mobile App Development',
-    desc: 'Native and cross-platform iOS & Android apps with Flutter and React Native — seamless UX, offline support, and push notifications.',
+    title: 'Mobile Applications',
+    desc: 'Reliable iOS and Android apps that make your services easier to access, manage, and grow across every device.',
     tags: ['iOS', 'Android', 'Flutter', 'React Native'],
   },
   {
-    icon: Database,
-    title: 'Custom Software & ERP',
-    desc: 'Custom business tools, CRM systems, inventory management, and billing automation tailored to your operational workflows.',
-    tags: ['CRM', 'Inventory', 'Billing', 'Automation'],
+    icon: Megaphone,
+    title: 'Digital Marketing & SEO Services',
+    desc: 'Search visibility, content, paid campaigns, and lead generation strategies designed to attract the right customers.',
+    tags: ['SEO', 'Google Ads', 'Content', 'Lead Gen'],
   },
   {
-    icon: Palette,
-    title: 'UI/UX Design & Branding',
-    desc: 'Figma wireframes, modern user journeys, brand identity design, logos, and interactive prototyping for web and mobile.',
-    tags: ['Figma', 'Wireframes', 'Brand Identity', 'Logos'],
+    icon: Boxes,
+    title: 'Custom ERP Software',
+    desc: 'Connected business operations with purpose-built workflows for inventory, billing, finance, and team productivity.',
+    tags: ['ERP', 'Inventory', 'Billing', 'Automation'],
   },
   {
-    icon: TrendingUp,
-    title: 'Digital Marketing & SEO',
-    desc: 'Search engine optimization, Google Ads management, social media marketing, and B2B lead generation campaigns that convert.',
-    tags: ['SEO', 'Google Ads', 'Social Media', 'Lead Gen'],
+    icon: UsersRound,
+    title: 'CRM Software',
+    desc: 'Organize customer relationships, follow-ups, sales pipelines, and service operations in one clear workspace.',
+    tags: ['Sales', 'Customers', 'Follow-ups', 'Reports'],
+  },
+  {
+    icon: Braces,
+    title: 'Custom Software',
+    desc: 'Flexible software solutions for unique processes, internal tools, integrations, and the challenges standard products cannot solve.',
+    tags: ['Integrations', 'Workflows', 'Dashboards', 'APIs'],
   },
 ];
 
@@ -53,8 +59,7 @@ export default function Services() {
             Our Core Services
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
-            From web and mobile to custom software and digital marketing — we cover the full
-            spectrum of digital product development.
+            We help businesses streamline their operations with:
           </p>
         </motion.div>
 

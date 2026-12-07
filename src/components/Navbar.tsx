@@ -37,11 +37,11 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-3 group flex-shrink-0">
-            <div className="relative h-14 w-14 flex items-center justify-center overflow-hidden flex-shrink-0 rounded-xl">
+            <div className="relative h-14 w-14 flex items-center justify-center overflow-hidden flex-shrink-0 rounded-xl bg-white p-1.5 ring-1 ring-orange-400/30 shadow-[0_0_18px_rgba(249,115,22,0.16)] transition-transform duration-300 group-hover:scale-[1.03]">
               <img
-                src="/logo.png"
-                alt="KP Technologies"
-                className="w-full h-full object-cover scale-[2.2] transform"
+                src="/KP_Insurance_Solution_Logo.png"
+                alt="KP Insurance Solution"
+                className="w-full h-full object-contain"
               />
             </div>
             <div className="flex flex-col leading-none">
@@ -49,7 +49,7 @@ export default function Navbar() {
                 KP Technologies
               </span>
               <span className="text-[9px] lg:text-[10px] text-cyan-400/80 font-medium tracking-wide uppercase">
-                by KP Industries
+                BY KP INDUSTRIES
               </span>
             </div>
           </a>
@@ -70,6 +70,12 @@ export default function Navbar() {
 
           {/* CTA */}
           <div className="hidden md:flex items-center gap-3">
+            <div className="hidden xl:flex flex-col items-end leading-tight">
+              <span className="text-xs font-semibold text-slate-200">{CONTACT.person}</span>
+              <a href={CONTACT.emailHref} className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors">
+                {CONTACT.email}
+              </a>
+            </div>
             <a
               href={CONTACT.phoneHref}
               aria-label={`Call KP Technologies at ${CONTACT.phone}`}
@@ -77,6 +83,15 @@ export default function Navbar() {
             >
               <Phone className="w-3.5 h-3.5" />
               {CONTACT.phone}
+            </a>
+            <a
+              href={CONTACT.websiteHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Visit ${CONTACT.website}`}
+              className="hidden xl:inline-flex items-center px-3.5 py-2.5 rounded-full glass border-orange-400/20 text-xs font-semibold text-slate-200 hover:border-orange-400/40 hover:text-orange-300 transition-all duration-300"
+            >
+              kpindustries.in
             </a>
             <a
               href="#contact"
@@ -117,6 +132,15 @@ export default function Navbar() {
               </button>
             </div>
             <div className="flex flex-col p-4 gap-1">
+              <div className="mx-2 mb-2 rounded-xl border border-white/8 bg-white/5 px-4 py-3">
+                <div className="text-xs font-semibold text-white">{CONTACT.person}</div>
+                <a href={CONTACT.emailHref} className="mt-1 block truncate text-[11px] text-slate-400 hover:text-cyan-400 transition-colors">
+                  {CONTACT.email}
+                </a>
+                <a href={CONTACT.websiteHref} target="_blank" rel="noopener noreferrer" className="mt-1 block truncate text-[11px] text-orange-300 hover:text-orange-200 transition-colors">
+                  {CONTACT.website}
+                </a>
+              </div>
               {navLinks.map((link) => (
                 <a
                   key={link.href}

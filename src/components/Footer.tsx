@@ -1,13 +1,13 @@
-import { MapPin, Mail, Phone, MessageCircle, ArrowUpRight } from 'lucide-react';
+import { MapPin, Mail, Phone, MessageCircle, ArrowUpRight, Globe2, UserRound } from 'lucide-react';
 import { CONTACT } from '@/lib/contact';
 
 const serviceLinks = [
-  'Web Design & Development',
-  'Mobile App Development',
-  'Custom Software & ERP',
-  'UI/UX Design & Branding',
-  'Digital Marketing & SEO',
-  'Tech Sponsorship & Incubation',
+  'Website Development',
+  'Mobile Applications',
+  'Digital Marketing & SEO Services',
+  'Custom ERP Software',
+  'CRM Software',
+  'Custom Software',
 ];
 
 const quickLinks = [
@@ -27,10 +27,12 @@ export default function Footer() {
           {/* Brand Summary */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src="/logo.png" alt="KP Technologies" className="h-9 w-auto object-contain" />
+              <div className="h-11 w-11 rounded-xl bg-white p-1.5 ring-1 ring-orange-400/30 shadow-[0_0_16px_rgba(249,115,22,0.14)]">
+                <img src="/KP_Insurance_Solution_Logo.png" alt="KP Insurance Solution" className="h-full w-full object-contain" />
+              </div>
               <div className="flex flex-col leading-none">
                 <span className="font-display font-bold text-white text-base">KP Technologies</span>
-                <span className="text-[10px] text-cyan-400/80 font-medium tracking-wide uppercase">by KP Industries</span>
+                <span className="text-[10px] text-cyan-400/80 font-medium tracking-wide uppercase">BY KP INDUSTRIES</span>
               </div>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed mb-5">
@@ -77,6 +79,10 @@ export default function Footer() {
           <div>
             <h4 className="font-display font-semibold text-white mb-4">Contact</h4>
             <ul className="space-y-4">
+              <li className="flex items-center gap-3">
+                <UserRound className="w-4 h-4 text-cyan-400 flex-shrink-0" />
+                <span className="text-slate-400 text-sm">{CONTACT.person}</span>
+              </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-cyan-400 flex-shrink-0 mt-0.5" />
                 <span className="text-slate-400 text-sm leading-relaxed">{CONTACT.address}</span>
@@ -91,6 +97,12 @@ export default function Footer() {
                 <Mail className="w-4 h-4 text-cyan-400 flex-shrink-0" />
                 <a href={CONTACT.emailHref} className="text-slate-400 hover:text-cyan-400 transition-colors text-sm">
                   {CONTACT.email}
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Globe2 className="w-4 h-4 text-orange-400 flex-shrink-0" />
+                <a href={CONTACT.websiteHref} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-orange-300 transition-colors text-sm">
+                  {CONTACT.website}
                 </a>
               </li>
               <li className="flex items-center gap-3">

@@ -1,21 +1,24 @@
 export const CONTACT = {
-  phone: '+91 9096837474',
-  phoneHref: 'tel:+919096837474',
-  whatsapp: 'https://wa.me/919096837474',
-  email: 'info@kpgl.in',
-  emailHref: 'mailto:info@kpgl.in',
+  person: 'Vinod Palwade',
+  phone: '+91 7709536367',
+  phoneHref: 'tel:+917709536367',
+  whatsapp: 'https://wa.me/917709536367',
+  email: 'Vinod@kpindustries.com',
+  emailHref: 'mailto:Vinod@kpindustries.com',
+  website: 'https://kpindustries.in',
+  websiteHref: 'https://kpindustries.in',
   address: 'Office No. 403 & 404, Skyline Building, Near CCD, Infront of Swaminarayan Mandir, Ambegaon Khurd, Pune – 411046, Maharashtra, India.',
   workingHours: 'Monday - Saturday | 9:30 AM - 6:30 PM IST',
   web3formsKey: '5e1d2b5a-3f7c-4e2b-9a8d-6c5f0a1b2e3d',
 };
 
 export const SERVICE_OPTIONS = [
-  'Web Design & Development',
-  'Mobile App Development',
-  'Custom Software & ERP',
-  'UI/UX Design & Branding',
-  'Digital Marketing & SEO',
-  'Tech Sponsorship & Incubation',
+  'Website Development',
+  'Mobile Applications',
+  'Digital Marketing & SEO Services',
+  'Custom ERP Software',
+  'CRM Software',
+  'Custom Software',
 ];
 
 export const PROJECT_TYPES = [
